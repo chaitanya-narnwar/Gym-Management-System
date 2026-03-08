@@ -11,7 +11,6 @@ def get_connection():
             port=3306,
             connect_timeout=3
         )
-        print("Database connected")
         return conn
     except Exception as e:
         print("Database connection failed")

@@ -9,7 +9,8 @@ def login_button():
 
     if user == "" or pwd == "":
         messagebox.showerror("Error", "Username and Password required")
-    elif user == "admin" and pwd == "123":
+    elif user == "Shree" and pwd == "1110":
+        
         root.destroy()
         import ui.dashboard_ui
     else:
